@@ -1,0 +1,43 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Vivado
+*.runs/
+*.cache/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.jou
+*.log
+*.wdb
+*.bit
+*.xpr
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+
+# ModelSim / Questa
+work/
+transcript
+vsim.wdb
+*.mpf
+
+# Icarus / compiled output
+a.out
+*.vvp
+*.vcd
+*.o
+*.out
+
+# Cadence / Synopsys
+*.vpd
+*.fsdb
+simv*
+csrc/
+xrun.*
+INCA_libs/
